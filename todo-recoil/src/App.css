@@ -1,0 +1,129 @@
+/* Container principal */
+.app-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.app-container h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+/* Input e botão de adicionar */
+.todo-input-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input-container input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.todo-input-container button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.todo-input-container button:hover {
+  background-color: #2980b9;
+}
+
+/* Filtros */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.filter-buttons button {
+  padding: 8px 16px;
+  background-color: #ecf0f1;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.filter-buttons button:hover {
+  background-color: #bdc3c7;
+}
+
+.filter-buttons button:disabled {
+  background-color: #3498db;
+  color: white;
+  border-color: #2980b9;
+  cursor: default;
+}
+
+/* Lista de tarefas */
+.todo-list {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  gap: 8px;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 16px;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #7f8c8d;
+}
+
+.todo-item button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.todo-item button:first-of-type {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.todo-item button:first-of-type:hover {
+  background-color: #27ae60;
+}
+
+.todo-item button:last-of-type {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.todo-item button:last-of-type:hover {
+  background-color: #c0392b;
+}
